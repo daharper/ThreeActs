@@ -1,0 +1,10 @@
+﻿<Settings>
+    <Database>
+        <Provider>Sqlite</Provider>
+        <Name>threeacts.db</Name>
+        <BusyTimeoutMs>5000</BusyTimeoutMs>
+        <ForeignKeys>on</ForeignKeys>
+        <JournalMode>wal</JournalMode>
+        <Synchronous>normal</Synchronous>
+    </Database>
+</Settings>
