@@ -176,9 +176,8 @@ end;
 {----------------------------------------------------------------------------------------------------------------------}
 function TOrder.GetCustomer: ICustomer;
 begin
-  if Assigned(fCustomer) then exit(fCustomer);
-
-  fCustomer := ResolveCustomer(fCustomerId).OrElse(nil);
+  if not Assigned(fCustomer) then
+    fCustomer := ResolveCustomer(fCustomerId).OrElse(nil);
 
   Result := fCustomer;
 end;
