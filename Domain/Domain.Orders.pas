@@ -232,11 +232,6 @@ end;
 procedure TOrder.SetCustomer(const aValue: ICustomer);
 begin
   fCustomer := aValue;
-
-//  if Assigned(aValue) then
-//    fCustomerId := aValue.Id
-//  else
-//    fCustomerId := 0;
 end;
 
 {----------------------------------------------------------------------------------------------------------------------}

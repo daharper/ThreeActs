@@ -24,9 +24,6 @@ object MainForm: TMainForm
     BevelOuter = bvNone
     ShowCaption = False
     TabOrder = 0
-    ExplicitLeft = 456
-    ExplicitTop = 216
-    ExplicitWidth = 185
     object btnPriority: TButton
       AlignWithMargins = True
       Left = 332
@@ -41,9 +38,6 @@ object MainForm: TMainForm
       Caption = 'Priority'
       TabOrder = 4
       OnClick = btnPriorityClick
-      ExplicitLeft = 120
-      ExplicitTop = 24
-      ExplicitHeight = 25
     end
     object btnHighValue: TButton
       AlignWithMargins = True
@@ -59,9 +53,6 @@ object MainForm: TMainForm
       Caption = 'High Value'
       TabOrder = 3
       OnClick = btnHighValueClick
-      ExplicitLeft = 120
-      ExplicitTop = 24
-      ExplicitHeight = 25
     end
     object btnOverdue: TButton
       AlignWithMargins = True
@@ -77,9 +68,6 @@ object MainForm: TMainForm
       Caption = 'Overdue'
       TabOrder = 2
       OnClick = btnOverdueClick
-      ExplicitLeft = 120
-      ExplicitTop = 24
-      ExplicitHeight = 25
     end
     object btnOutstanding: TButton
       AlignWithMargins = True
@@ -95,9 +83,6 @@ object MainForm: TMainForm
       Caption = 'Outstanding'
       TabOrder = 1
       OnClick = btnOutstandingClick
-      ExplicitLeft = 120
-      ExplicitTop = 24
-      ExplicitHeight = 25
     end
     object btnAllOrders: TButton
       AlignWithMargins = True
@@ -113,9 +98,6 @@ object MainForm: TMainForm
       Caption = 'All Orders'
       TabOrder = 0
       OnClick = btnAllOrdersClick
-      ExplicitLeft = 120
-      ExplicitTop = 24
-      ExplicitHeight = 25
     end
   end
   object StatusBar: TStatusBar
@@ -131,9 +113,6 @@ object MainForm: TMainForm
     Panels = <>
     SimplePanel = True
     SimpleText = 'Ready'
-    ExplicitLeft = 240
-    ExplicitTop = 768
-    ExplicitWidth = 0
   end
   object OrdersGrid: TStringGrid
     Left = 0
@@ -142,9 +121,5 @@ object MainForm: TMainForm
     Height = 427
     Align = alClient
     TabOrder = 2
-    ExplicitLeft = 560
-    ExplicitTop = 424
-    ExplicitWidth = 320
-    ExplicitHeight = 120
   end
 end
